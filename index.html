@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ayaa Daphine | Administrative Virtual Assistant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+:root{
+    --primary:#1F6F50;
+    --secondary:#2D8A63;
+    --accent:#56B887;
+    --light:#F5FCF8;
+    --white:#ffffff;
+    --dark:#1A2B24;
+    --shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:var(--dark);
+    background:var(--white);
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:3.5rem;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#666;
+    max-width:700px;
+    margin:0 auto 60px;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    max-width:1200px;
+    z-index:1000;
+
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(18px);
+
+    border-radius:70px;
+
+    padding:18px 40px;
+
+    box-shadow:var(--shadow);
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.2rem;
+    font-weight:700;
+    color:var(--primary);
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--secondary);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        rgba(15,45,32,.70),
+        rgba(15,45,32,.70)
+    ),
+
+    url("https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1800&q=80");
+ background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    padding:120px 20px;
+}
+
+.hero-content{
+    max-width:900px;
+    color:white;
+}
+
+.hero-badge{
+    display:inline-block;
+
+    background:rgba(255,255,255,.15);
+
+    padding:12px 25px;
+
+    border-radius:50px;
+
+    margin-bottom:25px;
+
+    backdrop-filter:blur(12px);
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:6rem;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    font-size:1.6rem;
+    font-weight:400;
+    color:#d9f7e9;
+    margin-bottom:25px;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+/* BUTTONS */
+
+.btn{
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:white;
+
+    padding:16px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* FLOATING SHAPES */
+
+.shape{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(50px);
+    opacity:.2;
+}
+
+.shape1{
+    width:250px;
+    height:250px;
+    background:#56B887;
+    top:100px;
+    left:-80px;
+}
+
+.shape2{
+    width:250px;
+    height:250px;
+    background:#2D8A63;
+    bottom:50px;
+    right:-80px;
+}
+
+/* STATS */
+
+.stats{
+    padding:70px 10%;
+    background:white;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+}
+
+.stat{
+    text-align:center;
+
+    background:var(--light);
+
+    padding:35px;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+}
+
+.stat:hover{
+    transform:translateY(-10px);
+}
+
+.stat h3{
+    font-size:2.8rem;
+    color:var(--primary);
+}
+
+.stat p{
+    color:#666;
+}
+
+/* ABOUT */
+
+.about{
+    background:var(--light);
+}
+
+.about-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(350px,1fr));
+
+    gap:30px;
+}
+
+.card{
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+/* SERVICES */
+
+.services-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+.service-card{
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:var(--shadow);
+
+    border-top:5px solid var(--accent);
+
+    transition:.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-12px);
+}
+
+.service-card i{
+    font-size:2rem;
+    color:var(--secondary);
+    margin-bottom:15px;
+}
+
+.service-card h3{
+    margin-bottom:15px;
+    color:var(--primary);
+}
+
+/* SKILLS */
+
+.skills{
+    background:var(--light);
+}
+
+.skill-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.skill i{
+    font-size:2rem;
+    color:var(--secondary);
+    margin-bottom:10px;
+}
+
+/* PROJECTS */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+/* PROCESS */
+
+.process{
+    background:var(--light);
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.process-card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:var(--shadow);
+    text-align:center;
+}
+
+.process-number{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+    background:white;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.testimonial{
+    background:var(--light);
+    padding:35px;
+    border-radius:25px;
+    box-shadow:var(--shadow);
+}
+
+.testimonial p{
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+.testimonial h4{
+    color:var(--primary);
+}
+
+/* TOOLS */
+
+.tools{
+    background:var(--light);
+}
+
+.tool-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.tool{
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:50px;
+
+    font-size:.95rem;
+}
+
+/* CTA */
+
+.cta{
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+}
+
+.cta h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact-card{
+    max-width:800px;
+    margin:auto;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    box-shadow:var(--shadow);
+}
+
+.contact-card h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3rem;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.contact-card p{
+    margin-bottom:12px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#102219;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-btn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    color:white;
+    text-decoration:none;
+
+    padding:16px 28px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    z-index:999;
+}
+
+.whatsapp-btn{
+    position:fixed;
+    left:25px;
+    bottom:25px;
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+    text-decoration:none;
+
+    font-size:1.8rem;
+
+    z-index:999;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:3.8rem;
+    }
+
+    .hero h2{
+        font-size:1.2rem;
+    }
+
+    .section-title{
+        font-size:2.5rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="nav-container">
+
+<div class="logo">Ayaa Daphine</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-badge">
+ Available for New Clients
+</div>
+
+<h1>Ayaa Daphine</h1>
+
+<h2>Administrative Virtual Assistant</h2>
+
+<p>
+Helping entrepreneurs, startups, coaches, consultants and
+small businesses stay organized through professional
+administrative support, email management, scheduling,
+data entry, document preparation and online research.
+</p>
+
+<a href="#contact" class="btn">
+Hire Me Today
+</a>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat">
+<h3>100%</h3>
+<p>Commitment</p>
+</div>
+
+<div class="stat">
+<h3>24hrs</h3>
+<p>Response Time</p>
+</div>
+
+<div class="stat">
+<h3>Remote</h3>
+<p>Worldwide Support</p>
+</div>
+
+<div class="stat">
+<h3>Professional</h3>
+<p>Administrative Services</p>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p class="section-subtitle">
+Reliable, organized and detail-oriented support for busy professionals.
+</p>
+
+<div class="about-grid">
+
+<div class="card">
+
+<h3>Professional Summary</h3>
+
+<p>
+I am a dedicated Administrative Virtual Assistant with experience
+in data entry, scheduling, email organization, document management,
+internet research and general administrative support.
+</p>
+
+<br>
+
+<p>
+My mission is to help businesses save time, improve productivity,
+and stay organized while focusing on growth.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Why Work With Me?</h3>
+
+<p>✔ Professional and Reliable</p>
+<p>✔ Excellent Communication Skills</p>
+<p>✔ Strong Organization</p>
+<p>✔ Attention to Detail</p>
+<p>✔ Deadline Focused</p>
+<p>✔ Confidential Handling of Information</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">Services</h2>
+
+<p class="section-subtitle">
+Professional administrative support tailored to your business needs.
+</p>
+
+<div class="services-grid">
+
+<div class="service-card">
+<i class="fas fa-envelope"></i>
+<h3>Email Management</h3>
+<p>Inbox organization, client communication and follow-ups.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-calendar-check"></i>
+<h3>Calendar Management</h3>
+<p>Scheduling meetings, appointments and reminders.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-database"></i>
+<h3>Data Entry</h3>
+<p>Accurate spreadsheet management and reporting.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-file-word"></i>
+<h3>Document Formatting</h3>
+<p>Professional documents, PDFs and presentations.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-search"></i>
+<h3>Internet Research</h3>
+<p>Lead generation, supplier research and data gathering.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-briefcase"></i>
+<h3>Administrative Support</h3>
+<p>General virtual assistance for entrepreneurs and businesses.</p>
+</div>
+
+</div>
+
+</section>
+<!-- SKILLS -->
+
+<section id="skills" class="skills">
+
+<h2 class="section-title">Core Skills</h2>
+
+<p class="section-subtitle">
+Tools and skills I use to help businesses stay productive and organized.
+</p>
+
+<div class="skill-grid">
+
+<div class="skill">
+<i class="fas fa-keyboard"></i>
+<h4>Data Entry</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-envelope-open-text"></i>
+<h4>Email Management</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-calendar-alt"></i>
+<h4>Calendar Management</h4>
+</div>
+
+<div class="skill">
+<i class="fab fa-google"></i>
+<h4>Google Workspace</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-file-excel"></i>
+<h4>Microsoft Office</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-search"></i>
+<h4>Internet Research</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-file-alt"></i>
+<h4>Document Formatting</h4>
+</div>
+
+<div class="skill">
+<i class="fas fa-comments"></i>
+<h4>Communication</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">Sample Projects</h2>
+
+<p class="section-subtitle">
+Examples of administrative support services I can provide.
+</p>
+
+<div class="project-grid">
+
+<div class="project-card">
+
+<h3>Data Entry & Records Management</h3>
+
+<p>
+Maintained organized spreadsheets, verified data accuracy,
+updated records and prepared reports for business operations.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Email & Calendar Support</h3>
+
+<p>
+Managed inboxes, coordinated appointments, scheduled meetings
+and organized communications for busy professionals.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Research & Lead Generation</h3>
+
+<p>
+Conducted internet research, gathered contact information,
+built lead lists and delivered organized databases.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+<h2 class="section-title">My Process</h2>
+
+<p class="section-subtitle">
+A simple and efficient workflow designed to help your business succeed.
+</p>
+
+<div class="process-grid">
+
+<div class="process-card">
+
+<div class="process-number">1</div>
+
+<h3>Consultation</h3>
+
+<p>
+Discuss your business needs and identify the tasks you need assistance with.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<div class="process-number">2</div>
+
+<h3>Planning</h3>
+
+<p>
+Create a clear strategy and workflow to manage your administrative tasks.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<div class="process-number">3</div>
+
+<h3>Execution</h3>
+
+<p>
+Complete tasks accurately and efficiently while maintaining communication.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<div class="process-number">4</div>
+
+<h3>Results</h3>
+
+<p>
+Deliver organized, reliable and professional support that saves you time.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<h2 class="section-title">What Clients Can Expect</h2>
+
+<p class="section-subtitle">
+Professional service, reliability and attention to detail.
+</p>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+
+<p>
+"Highly organized, professional and dependable. Administrative tasks
+were completed accurately and on time."
+</p>
+
+<h4>— Small Business Owner</h4>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+"Excellent communication and strong attention to detail.
+A valuable support partner for any growing business."
+</p>
+
+<h4>— Entrepreneur</h4>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+"Reliable virtual assistance that helped streamline daily operations
+and improve productivity."
+</p>
+
+<h4>— Consultant</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TOOLS -->
+
+<section class="tools">
+
+<h2 class="section-title">Tools I Use</h2>
+
+<p class="section-subtitle">
+Modern productivity tools that keep work organized and efficient.
+</p>
+
+<div class="tool-container">
+
+<div class="tool">Google Docs</div>
+<div class="tool">Google Sheets</div>
+<div class="tool">Gmail</div>
+<div class="tool">Google Calendar</div>
+<div class="tool">Microsoft Word</div>
+<div class="tool">Microsoft Excel</div>
+<div class="tool">Zoom</div>
+<div class="tool">Google Meet</div>
+<div class="tool">Trello</div>
+
+</div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+
+<h2>Ready To Delegate Your Administrative Tasks?</h2>
+
+<p style="max-width:700px;margin:20px auto 35px;">
+Let me help you stay organized, save time and focus on growing your business.
+</p>
+
+<a href="#contact" class="btn">
+Let's Get Started
+</a>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<div class="contact-card">
+
+<h2>Let's Work Together</h2>
+
+<p>
+Available for Administrative Virtual Assistant opportunities.
+</p>
+
+<br>
+
+<p>
+<strong>Email:</strong> ayaadaphine0@gmail.com
+</p>
+
+<p>
+<strong>Phone:</strong> +256 786 085 145
+</p>
+
+<p>
+<strong>Location:</strong> Gulu, Northern Uganda
+</p>
+
+<br>
+
+<a href="mailto:ayaadaphine0@gmail.com" class="btn">
+Send Email
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Ayaa Daphine</h3>
+
+<p>Administrative Virtual Assistant</p>
+
+<br>
+
+<p>
+Helping entrepreneurs and businesses stay organized,
+productive and successful.
+</p>
+
+<br>
+
+<p>
+© 2026 Ayaa Daphine. All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- FLOATING BUTTON -->
+
+<a href="#contact" class="floating-btn">
+Hire Me
+</a>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/256786085145"
+class="whatsapp-btn"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+</html>
